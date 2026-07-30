@@ -140,10 +140,22 @@ Leave them unset to keep analytics disabled.
 
 | Issue | Fix |
 | --- | --- |
+| `Get Pages site failed` / `configure-pages` Not Found | Enable Pages first: **Settings → Pages → Source → GitHub Actions**, then re-run the workflow |
+| Deploy job waiting / environment approval | Open **Settings → Environments → github-pages** and approve the first deployment if required |
 | 404 on the domain | Confirm Pages source is **GitHub Actions** and the latest workflow succeeded |
 | Workflow never runs | Confirm the file is on `main` at `.github/workflows/deploy.yml` |
 | Assets 404 | Do not set `NEXT_PUBLIC_BASE_PATH` for this user site |
 | Build fails in CI | Run `npm ci && npm run build` locally and fix errors before pushing |
+
+### Required one-time step
+
+Before the first successful deploy, set:
+
+```
+Settings → Pages → Build and deployment → Source → GitHub Actions
+```
+
+Without this, GitHub has no Pages site configured and deployment actions will fail.
 
 No additional configuration is required beyond enabling GitHub Pages with the
 **GitHub Actions** source.

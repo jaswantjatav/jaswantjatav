@@ -1,7 +1,7 @@
 # Deploy to GitHub Pages (https://jaswantjatav.github.io)
 #
-# After enabling Pages → Source: GitHub Actions in repo settings,
-# every push to main rebuilds and publishes automatically.
+# One-time: Settings → Pages → Source → GitHub Actions
+# Then every push to main rebuilds and publishes automatically.
 
 name: Deploy to GitHub Pages
 
@@ -31,9 +31,6 @@ jobs:
         with:
           node-version: "lts/*"
           cache: npm
-
-      - name: Setup Pages
-        uses: actions/configure-pages@v5
 
       - name: Install dependencies
         run: npm ci
