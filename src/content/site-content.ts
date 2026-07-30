@@ -45,7 +45,7 @@ export const aboutContent = {
   eyebrow: "Engineering leadership",
   lead: "I design and ship software that turns complex business problems into reliable, scalable platforms.",
   story: [
-    "Jaswant Singh Jatav is an engineering leader and solution architect with over 14 years of experience building enterprise software, multi-tenant SaaS platforms, and cloud-native microservices.",
+    "Jaswant Jatav is an engineering leader and solution architect with over 14 years of experience building enterprise software, multi-tenant SaaS platforms, and cloud-native microservices.",
     "As founder of CyberInfoware, he focuses on production-ready starter kits, enterprise SaaS platforms, and consulting that helps teams ship faster without sacrificing architecture quality.",
     "His work spans backend engineering, distributed systems, AI integration, and technical leadership — mentoring teams and establishing patterns that hold up under real production load.",
   ],
@@ -274,42 +274,6 @@ export const openSourceProjects: OpenSourceProject[] = [
     language: "TypeScript",
     topics: ["nestjs", "microservices", "starter"],
     featured: true,
-  },
-  {
-    id: "ast-code-review",
-    name: "AST Code Review Tool",
-    description:
-      "Static analysis and review assistance powered by AST insights. Coming soon.",
-    repoUrl: "https://github.com/jaswantjatav",
-    stars: 0,
-    forks: 0,
-    language: "TypeScript",
-    topics: ["ast", "code-review", "devtools"],
-    comingSoon: true,
-  },
-  {
-    id: "saas-starter",
-    name: "SaaS Starter",
-    description:
-      "Open foundations for multi-tenant SaaS — auth, tenancy, and billing hooks. Coming soon.",
-    repoUrl: "https://github.com/jaswantjatav",
-    stars: 0,
-    forks: 0,
-    language: "TypeScript",
-    topics: ["saas", "multi-tenant", "starter"],
-    comingSoon: true,
-  },
-  {
-    id: "ai-developer-toolkit",
-    name: "AI Developer Toolkit",
-    description:
-      "Utilities and patterns for integrating AI into engineering workflows. Coming soon.",
-    repoUrl: "https://github.com/jaswantjatav",
-    stars: 0,
-    forks: 0,
-    language: "TypeScript",
-    topics: ["ai", "devtools", "llm"],
-    comingSoon: true,
   },
 ];
 

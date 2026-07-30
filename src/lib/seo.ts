@@ -69,7 +69,7 @@ export function createPageMetadata({
     authors: [{ name: siteConfig.name, url: siteConfig.url }],
     creator: siteConfig.name,
     keywords: [
-      "Jaswant Singh Jatav",
+      "Jaswant Jatav",
       "Solution Architect",
       "Engineering Leader",
       "Microservices",
@@ -84,7 +84,6 @@ export function createPageMetadata({
 
 export function personJsonLd() {
   return {
-    "@context": "https://schema.org",
     "@type": "Person",
     name: siteConfig.name,
     url: siteConfig.url,
@@ -109,7 +108,6 @@ export function personJsonLd() {
 
 export function websiteJsonLd() {
   return {
-    "@context": "https://schema.org",
     "@type": "WebSite",
     name: siteConfig.name,
     url: siteConfig.url,
@@ -118,5 +116,13 @@ export function websiteJsonLd() {
       "@type": "Person",
       name: siteConfig.name,
     },
+  };
+}
+
+/** Single JSON-LD document — avoid top-level arrays (break some parsers). */
+export function siteJsonLd() {
+  return {
+    "@context": "https://schema.org",
+    "@graph": [personJsonLd(), websiteJsonLd()],
   };
 }

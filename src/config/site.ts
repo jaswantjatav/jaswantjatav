@@ -6,10 +6,10 @@
  */
 
 export const siteConfig = {
-  name: "Jaswant Singh Jatav",
+  name: "Jaswant Jatav",
   shortName: "Jaswant Jatav",
   title:
-    "Jaswant Singh Jatav — Engineering Leader, Solution Architect & Founder",
+    "Jaswant Jatav — Engineering Leader, Solution Architect & Founder",
   description:
     "Engineering leader and founder of CyberInfoware. 14+ years building scalable SaaS platforms, production-ready microservices, and cloud-native systems.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://jaswantjatav.github.io",

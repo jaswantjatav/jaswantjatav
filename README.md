@@ -1,6 +1,6 @@
-# Jaswant Singh Jatav — Personal Engineering Website
+# Jaswant Jatav — Personal Engineering Website
 
-Production-ready personal developer site for **Jaswant Singh Jatav** — Engineering Leader, Solution Architect, Open Source Maintainer, and Founder of [CyberInfoware](https://www.cyberinfoware.com).
+Production-ready personal developer site for **Jaswant Jatav** — Engineering Leader, Solution Architect, Open Source Maintainer, and Founder of [CyberInfoware](https://www.cyberinfoware.com).
 
 Built for **GitHub Pages** with Next.js static export.
 

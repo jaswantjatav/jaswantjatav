@@ -8,8 +8,7 @@ import { siteConfig } from "@/config/site";
 import { analyticsConfig } from "@/lib/analytics";
 import {
   createPageMetadata,
-  personJsonLd,
-  websiteJsonLd,
+  siteJsonLd,
 } from "@/lib/seo";
 import "./globals.css";
 
@@ -67,7 +66,7 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
-  const jsonLd = [personJsonLd(), websiteJsonLd()];
+  const jsonLd = siteJsonLd();
 
   return (
     <html
@@ -83,7 +82,9 @@ export default function RootLayout({
         />
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c"),
+          }}
         />
       </head>
       <body className="min-h-full flex flex-col font-sans">
