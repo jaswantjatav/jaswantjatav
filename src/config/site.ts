@@ -11,11 +11,11 @@ export const siteConfig = {
   title:
     "Jaswant Jatav — Engineering Leader, Solution Architect & Founder",
   description:
-    "Engineering leader and founder of CyberInfoware. 14+ years building scalable SaaS platforms, production-ready microservices, and cloud-native systems.",
+    "Engineering leader and founder of CyberInfoware. 14+ years in SaaS, microservices, cloud-native systems, and AI — Microsoft Certified Azure AI Engineer Associate.",
   url: process.env.NEXT_PUBLIC_SITE_URL || "https://jaswantjatav.github.io",
   locale: "en_US",
-  /** Update: primary professional email */
-  email: "contact@cyberinfoware.com",
+  /** Primary professional email — from resume */
+  email: "jaswantsingh.jatav@gmail.com",
   /** Update: GitHub profile */
   github: "https://github.com/jaswantjatav",
   githubUsername: process.env.NEXT_PUBLIC_GITHUB_USERNAME || "jaswantjatav",

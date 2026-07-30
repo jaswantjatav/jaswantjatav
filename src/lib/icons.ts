@@ -1,5 +1,6 @@
 import {
   Boxes,
+  Brain,
   Building2,
   Cloud,
   CloudCog,
@@ -31,6 +32,7 @@ import {
 
 const iconMap: Record<string, LucideIcon> = {
   Boxes,
+  Brain,
   Building2,
   Cloud,
   CloudCog,

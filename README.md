@@ -1,89 +1,128 @@
-# Jaswant Jatav — Personal Engineering Website
+# Hi, I'm Jaswant Jatav
 
-Production-ready personal developer site for **Jaswant Jatav** — Engineering Leader, Solution Architect, Open Source Maintainer, and Founder of [CyberInfoware](https://www.cyberinfoware.com).
+**Engineering Leader · Solution Architect · Open Source Maintainer · Founder of [CyberInfoware](https://www.cyberinfoware.com)**
 
-Built for **GitHub Pages** with Next.js static export.
+Microsoft Certified **Azure AI Engineer Associate** · **EXIN Agile Scrum Master**
 
-## Stack
+I design and deliver production-ready SaaS platforms, scalable microservices, microfrontends, and enterprise systems — across Node.js, NestJS, Next.js, React, Angular, AWS, Azure, Kubernetes, and AI-augmented architectures.
 
-- Next.js (App Router) + TypeScript
-- Tailwind CSS + shadcn/ui
-- Framer Motion (subtle motion)
-- Lucide Icons
-- Static export (`output: "export"`)
-- Dark mode default + light mode toggle
+With **14+ years** in software engineering, I lead architecture and delivery for distributed systems, mentor engineering teams, and build tools that help organizations ship faster without sacrificing quality.
 
-## Getting started
+---
 
-```bash
-npm install
-cp .env.example .env.local
-npm run dev
-```
+## Domains I work in
 
-Open [http://localhost:3000](http://localhost:3000).
+- SaaS product development & multi-tenant platforms
+- Enterprise application architecture
+- Microservices & microfrontend systems
+- API platforms (REST & GraphQL)
+- Cloud-native delivery (AWS, Azure, Kubernetes)
+- Identity & enterprise authentication (Keycloak, OIDC, SSO, RBAC)
+- Event-driven systems (Kafka, RabbitMQ)
+- AI-powered applications & agentic workflows
+- B2B / B2C product engineering
+- Technical leadership & Agile delivery
 
-## Scripts
+---
 
-| Command | Description |
+## What I'm building
+
+- **[NestJS Microservice Starter Kit](https://github.com/jaswantjatav)** — community edition for production-minded backends
+- Production-ready SaaS boilerplates
+- Multi-tenant SaaS platform
+- Enterprise microservice platform
+- Developer productivity tools
+- AI-powered engineering utilities
+
+---
+
+## Explore my work
+
+| | |
 | --- | --- |
-| `npm run dev` | Local development |
-| `npm run build` | Static export to `out/` |
-| `npm run lint` | ESLint |
-| `npm run type-check` | Strict TypeScript check |
-| `npm run format` | Format with Prettier |
+| **Portfolio** | [jaswantjatav.github.io](https://jaswantjatav.github.io) |
+| **CyberInfoware** | [cyberinfoware.com](https://www.cyberinfoware.com) |
+| **Blog** | [cyberinfoware.com/blog](https://www.cyberinfoware.com/blog) |
+| **GitHub** | [github.com/jaswantjatav](https://github.com/jaswantjatav) |
+| **Email** | [jaswantsingh.jatav@gmail.com](mailto:jaswantsingh.jatav@gmail.com) |
 
-## GitHub Pages
+---
 
-See **[DEPLOYMENT.md](./DEPLOYMENT.md)** for the full setup guide.
+## Core competencies
 
-Quick path:
+- Full-stack development (Node.js, NestJS, Next.js, React, Angular)
+- Application architecture & system design
+- Microservices & microfrontend architecture
+- API design & development (REST, GraphQL)
+- Cloud computing (AWS, Azure)
+- Database design & optimization (SQL & NoSQL)
+- DevOps, CI/CD & containers
+- SaaS product development
+- AI-powered application development
+- Agentic AI & GenAI architecture (LangChain, LangGraph, MCP)
+- Enterprise integrations & authentication systems
+- Team leadership & technical mentorship
 
-1. Create repository `jaswantjatav.github.io`
-2. Push `main`
-3. **Settings → Pages → Source → GitHub Actions**
-4. Every subsequent push to `main` redeploys automatically to `https://jaswantjatav.github.io`
+---
 
-## Updating content
+## Tech stack
 
-Most copy and links are config-driven:
+**Languages** — TypeScript, JavaScript (ES6+), Python, Java, PHP, C++ (Qt)
 
-| Path | Purpose |
-| --- | --- |
-| `src/config/site.ts` | Name, email, GitHub, LinkedIn, CyberInfoware URL, SEO defaults |
-| `src/content/site-content.ts` | Hero, about, experience, expertise, OSS, products, articles, etc. |
-| `src/lib/github.ts` | GitHub stats data source (static today → API later) |
-| `.env.example` | Site URL, base path, analytics IDs |
+**Backend** — NestJS, Node.js, Express.js, Spring Boot, FastAPI, Laravel, GraphQL, REST
 
-Comments in those files mark placeholders (repos, article URLs, testimonials, stats).
+**Frontend** — Next.js, React.js, Angular, Tailwind CSS, microfrontends (Module Federation)
 
-## Analytics (optional)
+**Data** — PostgreSQL, MySQL, MongoDB, MSSQL, Cassandra, Redis, SQLite
 
-Add repository secrets (or `.env.local`):
+**Messaging** — Apache Kafka, RabbitMQ
 
-- `NEXT_PUBLIC_GA_MEASUREMENT_ID`
-- `NEXT_PUBLIC_CLARITY_PROJECT_ID`
-- `NEXT_PUBLIC_GSC_VERIFICATION`
+**Cloud & DevOps** — AWS (EC2, S3, RDS, ECS, API Gateway, CloudFront), Azure, Docker, Kubernetes / OpenShift, GitHub Actions, Jenkins, JFrog
 
-Leave blank to keep analytics disabled.
+**Identity & security** — Keycloak, OIDC, SSO, JWT, RBAC
 
-## Architecture
+**AI & GenAI** — LangChain, LangGraph, Model Context Protocol (MCP), vector embeddings, multi-agent orchestration
 
-```
-src/
-  app/                 # Routes, SEO (robots, sitemap, manifest)
-  components/
-    layout/            # Header, footer, theme toggle
-    sections/          # Page sections
-    shared/            # Reusable cards, motion, CTAs
-    ui/                # shadcn primitives
-  config/              # Site config
-  content/             # Section content
-  lib/                 # SEO, GitHub, analytics, icons
-  types/               # Shared TypeScript types
-public/                # Static assets, favicons, .nojekyll
-```
+---
 
-## License
+## Featured projects
 
-Private / personal brand site. Product content © CyberInfoware.
+### NestJS Microservice Starter Kit
+
+A production-inspired community edition for developers building scalable NestJS backends.
+
+Start free, then explore premium editions on [CyberInfoware](https://www.cyberinfoware.com).
+
+### Professional SaaS Platform
+
+A production-ready SaaS foundation with multi-tenancy, authentication, billing, workspaces, and administration.
+
+### Enterprise SaaS Microservice Platform
+
+Enterprise-grade architecture with API gateway, domain-driven microservices, event-driven communication, and production-ready patterns.
+
+---
+
+## Certifications
+
+- Microsoft Certified: Azure AI Engineer Associate
+- EXIN Agile Scrum Master (ASM)
+
+---
+
+## Let's connect
+
+Open to conversations about enterprise software, SaaS products, solution architecture, technical consulting, and open-source collaboration.
+
+**Website:** [jaswantjatav.github.io](https://jaswantjatav.github.io)  
+**CyberInfoware:** [cyberinfoware.com](https://www.cyberinfoware.com)  
+**Email:** [jaswantsingh.jatav@gmail.com](mailto:jaswantsingh.jatav@gmail.com)
+
+---
+
+> Building scalable software, empowering developers, and sharing practical engineering knowledge through open source.
+
+<!--
+  GitHub profile README (repo: jaswantjatav/jaswantjatav).
+  Website/project docs: DEVELOPMENT.md · DEPLOYMENT.md
+-->

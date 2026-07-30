@@ -20,7 +20,7 @@ export const heroContent = {
   headline:
     "Engineering Scalable SaaS Platforms & Production-Ready Microservices",
   subheading:
-    "14+ years of software engineering as a Solution Architect, Technical Lead, Open Source Maintainer, and Founder of CyberInfoware — building systems that scale with the business.",
+    "14+ years as an engineering leader and solution architect — NestJS, cloud-native platforms, multi-tenant SaaS, and AI-augmented systems. Microsoft Certified Azure AI Engineer Associate. Founder of CyberInfoware.",
   primaryCtas: [
     {
       label: "Explore GitHub",
@@ -45,19 +45,20 @@ export const aboutContent = {
   eyebrow: "Engineering leadership",
   lead: "I design and ship software that turns complex business problems into reliable, scalable platforms.",
   story: [
-    "Jaswant Jatav is an engineering leader and solution architect with over 14 years of experience building enterprise software, multi-tenant SaaS platforms, and cloud-native microservices.",
-    "As founder of CyberInfoware, he focuses on production-ready starter kits, enterprise SaaS platforms, and consulting that helps teams ship faster without sacrificing architecture quality.",
-    "His work spans backend engineering, distributed systems, AI integration, and technical leadership — mentoring teams and establishing patterns that hold up under real production load.",
+    "Jaswant Jatav is an engineering leader and solution architect with 14+ years of experience across full-stack development, application architecture, cloud platforms, and technical leadership.",
+    "His work spans NestJS microservices, microfrontends, multi-tenant SaaS, enterprise authentication with Keycloak, and event-driven systems on AWS and Azure — including AI-powered and agentic workflows.",
+    "As founder of CyberInfoware, he builds production-ready starter kits and SaaS platforms, and consults with teams that need architecture quality without slowing delivery. He is a Microsoft Certified Azure AI Engineer Associate and an EXIN Agile Scrum Master.",
   ],
   focusAreas: [
-    "Enterprise Software",
     "SaaS Platforms",
     "Multi-Tenant Architecture",
     "Microservices",
-    "Cloud Native Systems",
-    "Distributed Systems",
-    "AI Integration",
-    "Backend Engineering",
+    "Microfrontends",
+    "API Design (REST & GraphQL)",
+    "Cloud Native (AWS & Azure)",
+    "Identity & Keycloak",
+    "Event-Driven Systems",
+    "Agentic AI & GenAI",
     "Technical Leadership",
   ],
 } as const;
@@ -69,37 +70,50 @@ export const experience: ExperienceItem[] = [
     company: "CyberInfoware",
     period: "Present",
     summary:
-      "Building premium SaaS platforms, microservice starter kits, and consulting practices for teams that need production-grade foundations.",
+      "Building premium SaaS platforms, NestJS microservice starter kits, and consulting practices for teams that need production-grade foundations.",
     highlights: [
-      "Product strategy for commercial SaaS and starter kits",
-      "Solution architecture for multi-tenant and cloud-native systems",
-      "Open-source community edition and enterprise product lines",
+      "Commercial SaaS and microservice product lines",
+      "Multi-tenant and cloud-native solution architecture",
+      "Open-source community edition alongside enterprise offerings",
     ],
   },
   {
-    id: "engineering-lead",
-    role: "Engineering Leader & Solution Architect",
-    company: "Enterprise & Product Organizations",
-    period: "2012 — Present",
+    id: "hoonar",
+    role: "Lead Consultant",
+    company: "Hoonar Tekwurks · Korn Ferry Talent Suite",
+    period: "Apr 2025 — Present",
     summary:
-      "Led architecture and delivery for scalable backend platforms, guiding teams through design reviews, cloud adoption, and system modernization.",
+      "Leading full-stack microservices and microfrontend delivery for an enterprise talent platform.",
     highlights: [
-      "Technical leadership across microservices and API platforms",
-      "Mentoring engineers on system design and backend practices",
-      "Cloud platforms, DevOps alignment, and performance optimization",
+      "NestJS microservices secured behind AWS API Gateway",
+      "React microfrontends with Vite Module Federation",
+      "GitHub Actions CI/CD onto Red Hat OpenShift (Kubernetes)",
     ],
   },
   {
-    id: "backend-specialist",
-    role: "Senior Backend & Platform Engineer",
-    company: "Product Engineering",
-    period: "Earlier career",
+    id: "zenstack",
+    role: "Principal Software Developer",
+    company: "Zenstack · we360.ai (MyZen)",
+    period: "May 2022 — Sep 2024",
     summary:
-      "Deep focus on Node.js/NestJS backends, data stores, messaging, and the operational concerns that make services reliable in production.",
+      "Principal architect for a high-throughput multi-tenant employee monitoring SaaS platform.",
     highlights: [
-      "API design, authentication, and multi-tenant data isolation",
-      "Event-driven patterns with Redis, RabbitMQ, and databases",
-      "Enterprise application development and integrations",
+      "Multi-tenancy with dynamic subdomains, Keycloak realms, and Stripe billing",
+      "Kafka ingestion pipelines into Cassandra at high volume",
+      "Polyglot services across Spring Boot, FastAPI, Node.js, and React",
+    ],
+  },
+  {
+    id: "earlier",
+    role: "Engineering Leadership & Consulting",
+    company: "Enterprise & product engagements",
+    period: "2011 — 2022",
+    summary:
+      "Progressive roles from developer to project manager and consultant across insurance, field service, real estate, government, and SaaS domains.",
+    highlights: [
+      "AWS/EKS architectures, SAP integrations, and high-availability APIs",
+      "Team leadership for multi-domain Agile product delivery",
+      "Full-stack platforms spanning Node.js, Java, PHP, Angular, and React",
     ],
   },
 ];
@@ -109,35 +123,42 @@ export const expertise: ExpertiseItem[] = [
     id: "microservices",
     title: "Microservices",
     description:
-      "Decompose domains into independently deployable services with clear boundaries and contracts.",
+      "Distributed NestJS and polyglot services with clear boundaries, gateways, and deployability.",
     icon: "Boxes",
+  },
+  {
+    id: "microfrontends",
+    title: "Microfrontends",
+    description:
+      "Module Federation architectures that split large enterprise UIs into independent teams and releases.",
+    icon: "Component",
   },
   {
     id: "saas",
     title: "SaaS Platforms",
     description:
-      "End-to-end SaaS foundations — billing-ready tenancy, auth, and operational tooling.",
+      "Multi-tenant SaaS with billing, workspaces, and operational foundations for B2B and B2C products.",
     icon: "Cloud",
   },
   {
     id: "multi-tenant",
     title: "Multi-Tenant Architecture",
     description:
-      "Isolation models, shared infrastructure, and tenancy patterns that scale safely.",
+      "Subdomain routing, realm isolation, and shared-platform patterns that scale safely.",
     icon: "Layers",
   },
   {
     id: "nestjs",
     title: "NestJS",
     description:
-      "Modular NestJS backends with testing, observability, and production conventions.",
+      "Modular NestJS backends with messaging, auth, and production conventions.",
     icon: "Server",
   },
   {
     id: "nodejs",
     title: "Node.js",
     description:
-      "High-throughput Node services with careful async design and resource control.",
+      "High-throughput Node and Express services with careful async design and resiliency.",
     icon: "Cpu",
   },
   {
@@ -151,43 +172,57 @@ export const expertise: ExpertiseItem[] = [
     id: "react",
     title: "React",
     description:
-      "Component-driven UIs with accessibility, performance, and maintainable state.",
+      "Component-driven React UIs, dashboards, and federated frontend modules.",
     icon: "Component",
+  },
+  {
+    id: "angular",
+    title: "Angular",
+    description:
+      "Enterprise Angular applications for complex domain workflows and admin platforms.",
+    icon: "Globe",
   },
   {
     id: "nextjs",
     title: "Next.js",
     description:
-      "App Router sites and apps optimized for static delivery and Core Web Vitals.",
+      "Next.js apps and sites optimized for performance and maintainable delivery.",
     icon: "Globe",
   },
   {
-    id: "kubernetes",
-    title: "Kubernetes",
+    id: "api-design",
+    title: "API Design",
     description:
-      "Container orchestration, rolling deploys, and service topology for cloud workloads.",
-    icon: "Ship",
+      "REST and GraphQL APIs with versioning, auth, and contracts clients can rely on.",
+    icon: "Webhook",
   },
   {
-    id: "docker",
-    title: "Docker",
+    id: "graphql",
+    title: "GraphQL",
     description:
-      "Reproducible images and local-to-prod parity for services and workers.",
-    icon: "Container",
+      "GraphQL APIs and data layers for flexible client queries and aggregated views.",
+    icon: "Network",
+  },
+  {
+    id: "keycloak",
+    title: "Keycloak & Identity",
+    description:
+      "OIDC, SSO, JWT, and RBAC with Keycloak realms for multi-tenant authentication.",
+    icon: "ShieldCheck",
+  },
+  {
+    id: "kafka",
+    title: "Kafka",
+    description:
+      "High-availability event streaming for ingestion pipelines and decoupled consumers.",
+    icon: "Workflow",
   },
   {
     id: "rabbitmq",
     title: "RabbitMQ",
     description:
-      "Reliable messaging for async workflows, retries, and decoupled consumers.",
+      "Reliable messaging for async workflows, retries, and service decoupling.",
     icon: "Workflow",
-  },
-  {
-    id: "redis",
-    title: "Redis",
-    description:
-      "Caching, sessions, rate limits, and ephemeral coordination at low latency.",
-    icon: "Zap",
   },
   {
     id: "postgresql",
@@ -197,31 +232,45 @@ export const expertise: ExpertiseItem[] = [
     icon: "Database",
   },
   {
+    id: "cassandra",
+    title: "Cassandra",
+    description:
+      "Distributed NoSQL for high-write telemetry and time-series style workloads.",
+    icon: "Database",
+  },
+  {
+    id: "kubernetes",
+    title: "Kubernetes",
+    description:
+      "Container orchestration on Kubernetes and OpenShift for cloud-native workloads.",
+    icon: "Ship",
+  },
+  {
+    id: "docker",
+    title: "Docker",
+    description:
+      "Reproducible images, private registries, and local-to-prod parity for services.",
+    icon: "Container",
+  },
+  {
     id: "aws",
     title: "AWS",
     description:
-      "Cloud-native architectures on AWS with pragmatic cost and reliability trade-offs.",
+      "EC2, S3, RDS, ECS, API Gateway, CloudFront, and EKS-oriented architectures.",
     icon: "CloudCog",
   },
   {
     id: "azure",
     title: "Azure",
     description:
-      "Enterprise cloud deployments and integrations on the Microsoft stack.",
+      "Microsoft Azure cloud delivery backed by Azure AI Engineer Associate certification.",
     icon: "Cloud",
   },
   {
-    id: "gcp",
-    title: "GCP",
-    description:
-      "Managed services and data platforms on Google Cloud when the workload fits.",
-    icon: "CloudSun",
-  },
-  {
     id: "devops",
-    title: "DevOps",
+    title: "DevOps & CI/CD",
     description:
-      "CI/CD, environments, and release discipline that keep delivery predictable.",
+      "GitHub Actions, Jenkins, and artifact pipelines that keep releases predictable.",
     icon: "GitBranch",
   },
   {
@@ -232,32 +281,25 @@ export const expertise: ExpertiseItem[] = [
     icon: "Network",
   },
   {
-    id: "api-design",
-    title: "API Design",
+    id: "ai",
+    title: "AI Engineering",
     description:
-      "Versioned, documented HTTP and event APIs that clients can rely on.",
-    icon: "Webhook",
+      "AI-augmented products, Copilot workflows, and practical GenAI integration.",
+    icon: "Sparkles",
   },
   {
-    id: "auth",
-    title: "Authentication",
+    id: "agentic-ai",
+    title: "Agentic AI",
     description:
-      "Identity, sessions, OAuth, and tenant-aware authorization models.",
-    icon: "ShieldCheck",
+      "LangChain, LangGraph, MCP, multi-agent orchestration, and vector embeddings.",
+    icon: "Brain",
   },
   {
     id: "performance",
     title: "Performance Optimization",
     description:
-      "Profiling, caching, and architectural fixes for measurable latency gains.",
+      "Profiling, caching, and architectural fixes for measurable latency and cost gains.",
     icon: "Gauge",
-  },
-  {
-    id: "ai",
-    title: "AI Engineering",
-    description:
-      "Practical AI integration into products — retrieval, tooling, and guardrails.",
-    icon: "Sparkles",
   },
 ];
 
