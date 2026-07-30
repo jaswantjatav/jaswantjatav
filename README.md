@@ -121,8 +121,3 @@ Open to conversations about enterprise software, SaaS products, solution archite
 ---
 
 > Building scalable software, empowering developers, and sharing practical engineering knowledge through open source.
-
-<!--
-  GitHub profile README (repo: jaswantjatav/jaswantjatav).
-  Website/project docs: DEVELOPMENT.md · DEPLOYMENT.md
--->
