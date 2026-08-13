@@ -89,8 +89,6 @@ With **14+ years** in software engineering, I lead architecture and delivery for
 
 A production-inspired community edition for developers building scalable NestJS backends.
 
-Start free, then explore premium editions on [CyberInfoware](https://www.cyberinfoware.com).
-
 ### Professional SaaS Platform
 
 A production-ready SaaS foundation with multi-tenancy, authentication, billing, workspaces, and administration.
