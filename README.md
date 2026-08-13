@@ -1,6 +1,6 @@
 # Hi, I'm Jaswant Jatav
 
-**Engineering Leader · Solution Architect · Open Source Maintainer · Founder of [CyberInfoware](https://www.cyberinfoware.com)**
+**Engineering Leader · Solution Architect · Open Source Maintainer**
 
 Microsoft Certified **Azure AI Engineer Associate** · **EXIN Agile Scrum Master**
 
