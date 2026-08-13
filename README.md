@@ -111,7 +111,6 @@ Enterprise-grade architecture with API gateway, domain-driven microservices, eve
 Open to conversations about enterprise software, SaaS products, solution architecture, technical consulting, and open-source collaboration.
 
 **Website:** [jaswantjatav.github.io](https://jaswantjatav.github.io)  
-**CyberInfoware:** [cyberinfoware.com](https://www.cyberinfoware.com)  
 **Email:** [jaswantsingh.jatav@gmail.com](mailto:jaswantsingh.jatav@gmail.com)
 
 ---
