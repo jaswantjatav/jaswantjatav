@@ -41,8 +41,6 @@ With **14+ years** in software engineering, I lead architecture and delivery for
 | | |
 | --- | --- |
 | **Portfolio** | [jaswantjatav.github.io](https://jaswantjatav.github.io) |
-| **CyberInfoware** | [cyberinfoware.com](https://www.cyberinfoware.com) |
-| **Blog** | [cyberinfoware.com/blog](https://www.cyberinfoware.com/blog) |
 | **GitHub** | [github.com/jaswantjatav](https://github.com/jaswantjatav) |
 | **Email** | [jaswantsingh.jatav@gmail.com](mailto:jaswantsingh.jatav@gmail.com) |
 
